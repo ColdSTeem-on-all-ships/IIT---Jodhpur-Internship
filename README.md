@@ -10,7 +10,7 @@ pip install numpy pillow matplotlib
 
 Download the datasets yourself (they are not included here):
 
-- M3T Façade: https://github.com/oakleyyy414/M3T-facade
+- M3T Facade: https://github.com/oakleyyy414/M3T-facade
 - BFDD: https://data.mendeley.com/datasets/9ych7czvyg/1
 
 ## Run
